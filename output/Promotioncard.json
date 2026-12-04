@@ -1,6 +1,6 @@
 {
   "meta": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "version": "1.0.0"
   },
   "data": {
@@ -8,8 +8,8 @@
     "name": "Promotion card",
     "type": "special",
     "releaseDate": null,
-    "baseSetSize": 112,
-    "totalSetSize": 404,
+    "baseSetSize": 113,
+    "totalSetSize": 407,
     "languages": [
       "English",
       "Thai"
@@ -8368,6 +8368,35 @@
         "foreignData": null
       },
       {
+        "id": "OP17-048_p2",
+        "number": "OP17-048",
+        "name": "Shiki",
+        "rarity": "SR",
+        "cardClass": "CHARACTER",
+        "cost": "7",
+        "life": null,
+        "attribute": [
+          "Slash"
+        ],
+        "power": "9000",
+        "counter": null,
+        "color": [
+          "Blue"
+        ],
+        "feature": [
+          "Rocks Pirates"
+        ],
+        "trigger": null,
+        "blockIcon": "5",
+        "effect": "[Rush: Character] [When Attacking]/[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card with a type including \"Rocks Pirates\" from your hand: Give up to 1 of your opponent's Characters −3000 power during this turn.",
+        "imageUrl": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/OP17-048_p2.png",
+        "isParallel": true,
+        "languages": [
+          "English"
+        ],
+        "foreignData": null
+      },
+      {
         "id": "OP17-054_p2",
         "number": "OP17-054",
         "name": "Miss Buckingham Stussy",
@@ -8420,6 +8449,36 @@
         "blockIcon": "5",
         "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power. [On Play] If there is a Character with a cost of 12 or more, K.O. up to 1 of your opponent's Characters with a cost of 2 or less.",
         "imageUrl": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/OP17-090_p1.png",
+        "isParallel": true,
+        "languages": [
+          "English"
+        ],
+        "foreignData": null
+      },
+      {
+        "id": "OP18-119_p3",
+        "number": "OP18-119",
+        "name": "Saint Shamrock",
+        "rarity": "SEC",
+        "cardClass": "CHARACTER",
+        "cost": "8",
+        "life": null,
+        "attribute": [
+          "Slash"
+        ],
+        "power": "9000",
+        "counter": null,
+        "color": [
+          "Black"
+        ],
+        "feature": [
+          "Celestial Dragons",
+          "Holy Knights of God"
+        ],
+        "trigger": null,
+        "blockIcon": "5",
+        "effect": "[On K.O.] You may trash 1 card from your hand: Play this Character card from your trash. [Activate: Main] [Once Per Turn] If this Character was played on this turn, play up to 1 {Holy Knights of God} type Character card with a cost of 6 or less from your trash.",
+        "imageUrl": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/OP18-119_p3.png",
         "isParallel": true,
         "languages": [
           "English"
@@ -14616,6 +14675,36 @@
         "blockIcon": "5",
         "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 <Wisdom> attribute card, add it to your hand and place the rest at the bottom of your deck in any order. Then, trash 1 card from your hand.",
         "imageUrl": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/P-160.png",
+        "isParallel": false,
+        "languages": [
+          "English"
+        ],
+        "foreignData": null
+      },
+      {
+        "id": "P-162",
+        "number": "P-162",
+        "name": "Mr.Prince",
+        "rarity": "P",
+        "cardClass": "CHARACTER",
+        "cost": "1",
+        "life": null,
+        "attribute": [
+          "Strike"
+        ],
+        "power": "2000",
+        "counter": "2000",
+        "color": [
+          "Blue"
+        ],
+        "feature": [
+          "Alabasta",
+          "Straw Hat Crew"
+        ],
+        "trigger": null,
+        "blockIcon": "5",
+        "effect": "Also treat this card's name as [Sanji] according to the rules. [On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Alabasta} type card, add it to your hand and place the rest at the bottom of your deck in any order. Then, trash 1 card from your hand.",
+        "imageUrl": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/P-162.png",
         "isParallel": false,
         "languages": [
           "English"
