@@ -1,0 +1,851 @@
+{
+    "meta": {
+        "date": "2026-12-18",
+        "version": "1.0.0",
+        "set": 556037,
+        "language": "en"
+    },
+    "data": {
+        "code": "ST37",
+        "cards": [
+            {
+                "id": "ST37-001",
+                "number": "ST37-001",
+                "type": "L",
+                "class": "LEADER",
+                "name": "Monkey.D.Luffy",
+                "cost": "3",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "5000",
+                "counter": "-",
+                "color": [
+                    "Red",
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "Under the rules of this game, you can only include {Alabasta} type cards in your deck. [When Attacking] Draw 2 cards. Then, at the end of this turn, trash cards from your hand until you have 7 cards in your hand.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-001.png"
+            },
+            {
+                "id": "ST37-001_p1",
+                "number": "ST37-001",
+                "type": "L",
+                "class": "LEADER",
+                "name": "Monkey.D.Luffy",
+                "cost": "3",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "5000",
+                "counter": "-",
+                "color": [
+                    "Red",
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "Under the rules of this game, you can only include {Alabasta} type cards in your deck. [When Attacking] Draw 2 cards. Then, at the end of this turn, trash cards from your hand until you have 7 cards in your hand.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-001_p1.png"
+            },
+            {
+                "id": "ST37-002",
+                "number": "ST37-002",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Usopp",
+                "cost": "2",
+                "attribute": [
+                    "Ranged"
+                ],
+                "trigger": "N/A",
+                "power": "1000",
+                "counter": "1000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.) [On K.O.] K.O. up to 1 of your opponent's Characters with 2000 power or less.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-002.png"
+            },
+            {
+                "id": "ST37-002_p1",
+                "number": "ST37-002",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Usopp",
+                "cost": "2",
+                "attribute": [
+                    "Ranged"
+                ],
+                "trigger": "N/A",
+                "power": "1000",
+                "counter": "1000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.) [On K.O.] K.O. up to 1 of your opponent's Characters with 2000 power or less.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-002_p1.png"
+            },
+            {
+                "id": "ST37-003",
+                "number": "ST37-003",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Sanji",
+                "cost": "2",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "3000",
+                "counter": "2000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[On Play] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 4000 base power or less.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-003.png"
+            },
+            {
+                "id": "ST37-003_p1",
+                "number": "ST37-003",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Sanji",
+                "cost": "2",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "3000",
+                "counter": "2000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[On Play] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 4000 base power or less.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-003_p1.png"
+            },
+            {
+                "id": "ST37-004",
+                "number": "ST37-004",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Tony Tony.Chopper",
+                "cost": "4",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "6000",
+                "counter": "1000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Animal",
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "-",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-004.png"
+            },
+            {
+                "id": "ST37-004_p1",
+                "number": "ST37-004",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Tony Tony.Chopper",
+                "cost": "4",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "6000",
+                "counter": "1000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Animal",
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "-",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-004_p1.png"
+            },
+            {
+                "id": "ST37-005",
+                "number": "ST37-005",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Nami",
+                "cost": "1",
+                "attribute": [
+                    "Wisdom"
+                ],
+                "trigger": "N/A",
+                "power": "1000",
+                "counter": "2000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Activate: Main] You may trash this Character: If your Leader has the {Alabasta} type, give up to 1 of your opponent's Characters −2000 power during this turn.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-005.png"
+            },
+            {
+                "id": "ST37-005_p1",
+                "number": "ST37-005",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Nami",
+                "cost": "1",
+                "attribute": [
+                    "Wisdom"
+                ],
+                "trigger": "N/A",
+                "power": "1000",
+                "counter": "2000",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Activate: Main] You may trash this Character: If your Leader has the {Alabasta} type, give up to 1 of your opponent's Characters −2000 power during this turn.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-005_p1.png"
+            },
+            {
+                "id": "ST37-006",
+                "number": "ST37-006",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Portgas.D.Ace",
+                "cost": "8",
+                "attribute": [
+                    "Special"
+                ],
+                "trigger": "N/A",
+                "power": "8000",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Whitebeard Pirates"
+                ],
+                "block_icon": "5",
+                "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.) [On Play] Give up to 1 of your opponent's Characters −3000 power during this turn.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-006.png"
+            },
+            {
+                "id": "ST37-006_p1",
+                "number": "ST37-006",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Portgas.D.Ace",
+                "cost": "8",
+                "attribute": [
+                    "Special"
+                ],
+                "trigger": "N/A",
+                "power": "8000",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Whitebeard Pirates"
+                ],
+                "block_icon": "5",
+                "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.) [On Play] Give up to 1 of your opponent's Characters −3000 power during this turn.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-006_p1.png"
+            },
+            {
+                "id": "ST37-007",
+                "number": "ST37-007",
+                "type": "SR",
+                "class": "CHARACTER",
+                "name": "Monkey.D.Luffy",
+                "cost": "7",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "9000",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Rush] (This card can attack on the turn in which it is played.) [Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Negate the effect of up to 1 of your opponent's Characters with 10000 power or less during this turn.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-007.png"
+            },
+            {
+                "id": "ST37-007_p1",
+                "number": "ST37-007",
+                "type": "SR",
+                "class": "CHARACTER",
+                "name": "Monkey.D.Luffy",
+                "cost": "7",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "9000",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Rush] (This card can attack on the turn in which it is played.) [Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Negate the effect of up to 1 of your opponent's Characters with 10000 power or less during this turn.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-007_p1.png"
+            },
+            {
+                "id": "ST37-008",
+                "number": "ST37-008",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Roronoa Zoro",
+                "cost": "2",
+                "attribute": [
+                    "Slash"
+                ],
+                "trigger": "N/A",
+                "power": "4000",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[DON!! x1] This Character gains +1000 power.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-008.png"
+            },
+            {
+                "id": "ST37-008_p1",
+                "number": "ST37-008",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Roronoa Zoro",
+                "cost": "2",
+                "attribute": [
+                    "Slash"
+                ],
+                "trigger": "N/A",
+                "power": "4000",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[DON!! x1] This Character gains +1000 power.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-008_p1.png"
+            },
+            {
+                "id": "ST37-009",
+                "number": "ST37-009",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Igaram",
+                "cost": "1",
+                "attribute": [
+                    "Ranged"
+                ],
+                "trigger": "N/A",
+                "power": "2000",
+                "counter": "2000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "If your {Alabasta} type Character would be removed from the field by your opponent's effect, you may place this Character at the bottom of the owner's deck instead.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-009.png"
+            },
+            {
+                "id": "ST37-009_p1",
+                "number": "ST37-009",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Igaram",
+                "cost": "1",
+                "attribute": [
+                    "Ranged"
+                ],
+                "trigger": "N/A",
+                "power": "2000",
+                "counter": "2000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "If your {Alabasta} type Character would be removed from the field by your opponent's effect, you may place this Character at the bottom of the owner's deck instead.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-009_p1.png"
+            },
+            {
+                "id": "ST37-010",
+                "number": "ST37-010",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Koza",
+                "cost": "2",
+                "attribute": [
+                    "Slash"
+                ],
+                "trigger": "N/A",
+                "power": "3000",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "[On Play] Draw 1 card and trash 1 card from your hand. [On K.O.] Your opponent trashes 1 card from their hand.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-010.png"
+            },
+            {
+                "id": "ST37-010_p1",
+                "number": "ST37-010",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Koza",
+                "cost": "2",
+                "attribute": [
+                    "Slash"
+                ],
+                "trigger": "N/A",
+                "power": "3000",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "[On Play] Draw 1 card and trash 1 card from your hand. [On K.O.] Your opponent trashes 1 card from their hand.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-010_p1.png"
+            },
+            {
+                "id": "ST37-011",
+                "number": "ST37-011",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Smoker",
+                "cost": "6",
+                "attribute": [
+                    "Special"
+                ],
+                "trigger": "N/A",
+                "power": "8000",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Navy"
+                ],
+                "block_icon": "5",
+                "effect": "-",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-011.png"
+            },
+            {
+                "id": "ST37-011_p1",
+                "number": "ST37-011",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Smoker",
+                "cost": "6",
+                "attribute": [
+                    "Special"
+                ],
+                "trigger": "N/A",
+                "power": "8000",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Navy"
+                ],
+                "block_icon": "5",
+                "effect": "-",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-011_p1.png"
+            },
+            {
+                "id": "ST37-012",
+                "number": "ST37-012",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Chaka & Pell",
+                "cost": "5",
+                "attribute": [
+                    "Slash"
+                ],
+                "trigger": "N/A",
+                "power": "6000",
+                "counter": "-",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "[Rush] (This card can attack on the turn in which it is played.) [On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: If your Leader has the {Alabasta} type, make this Character the new target of the attack.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-012.png"
+            },
+            {
+                "id": "ST37-012_p1",
+                "number": "ST37-012",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Chaka & Pell",
+                "cost": "5",
+                "attribute": [
+                    "Slash"
+                ],
+                "trigger": "N/A",
+                "power": "6000",
+                "counter": "-",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "[Rush] (This card can attack on the turn in which it is played.) [On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: If your Leader has the {Alabasta} type, make this Character the new target of the attack.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-012_p1.png"
+            },
+            {
+                "id": "ST37-013",
+                "number": "ST37-013",
+                "type": "SR",
+                "class": "CHARACTER",
+                "name": "Nefeltari Vivi & Karoo",
+                "cost": "3",
+                "attribute": [
+                    "Slash",
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "-",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Animal",
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "[On K.O.] Play up to 1 Character card with a cost of 5 or less from your hand. [Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Give up to 1 rested DON!! card to your Leader or 1 of your Characters. Then, if your opponent has 5 or more cards in their hand, your opponent trashes 1 card from their hand.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-013.png"
+            },
+            {
+                "id": "ST37-013_p1",
+                "number": "ST37-013",
+                "type": "SR",
+                "class": "CHARACTER",
+                "name": "Nefeltari Vivi & Karoo",
+                "cost": "3",
+                "attribute": [
+                    "Slash",
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "-",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Animal",
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "[On K.O.] Play up to 1 Character card with a cost of 5 or less from your hand. [Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Give up to 1 rested DON!! card to your Leader or 1 of your Characters. Then, if your opponent has 5 or more cards in their hand, your opponent trashes 1 card from their hand.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-013_p1.png"
+            },
+            {
+                "id": "ST37-014",
+                "number": "ST37-014",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Eyelashes",
+                "cost": "1",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "1000",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Animal",
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "If you only have {Alabasta} type Characters, this Character gains [Blocker]. (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-014.png"
+            },
+            {
+                "id": "ST37-014_p1",
+                "number": "ST37-014",
+                "type": "C",
+                "class": "CHARACTER",
+                "name": "Eyelashes",
+                "cost": "1",
+                "attribute": [
+                    "Strike"
+                ],
+                "trigger": "N/A",
+                "power": "1000",
+                "counter": "1000",
+                "color": [
+                    "Blue"
+                ],
+                "feature": [
+                    "Animal",
+                    "Alabasta"
+                ],
+                "block_icon": "5",
+                "effect": "If you only have {Alabasta} type Characters, this Character gains [Blocker]. (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-014_p1.png"
+            },
+            {
+                "id": "ST37-015",
+                "number": "ST37-015",
+                "type": "C",
+                "class": "EVENT",
+                "name": "You're the One Who's a Minnow!!!",
+                "cost": "1",
+                "attribute": [],
+                "trigger": "[Trigger] Trash up to 1 of your opponent's Characters with 5000 power or less.",
+                "power": "-",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Counter] If you only have {Alabasta} type Characters, up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-015.png"
+            },
+            {
+                "id": "ST37-015_p1",
+                "number": "ST37-015",
+                "type": "C",
+                "class": "EVENT",
+                "name": "You're the One Who's a Minnow!!!",
+                "cost": "1",
+                "attribute": [],
+                "trigger": "[Trigger] Trash up to 1 of your opponent's Characters with 5000 power or less.",
+                "power": "-",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Counter] If you only have {Alabasta} type Characters, up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-015_p1.png"
+            },
+            {
+                "id": "ST37-016",
+                "number": "ST37-016",
+                "type": "C",
+                "class": "EVENT",
+                "name": "You Still Don't Get It!!",
+                "cost": "1",
+                "attribute": [],
+                "trigger": "N/A",
+                "power": "-",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Main] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 3000 base power or less. [Counter] Your Leader gains +3000 power during this battle.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-016.png"
+            },
+            {
+                "id": "ST37-016_p1",
+                "number": "ST37-016",
+                "type": "C",
+                "class": "EVENT",
+                "name": "You Still Don't Get It!!",
+                "cost": "1",
+                "attribute": [],
+                "trigger": "N/A",
+                "power": "-",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Main] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 3000 base power or less. [Counter] Your Leader gains +3000 power during this battle.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-016_p1.png"
+            },
+            {
+                "id": "ST37-017",
+                "number": "ST37-017",
+                "type": "C",
+                "class": "EVENT",
+                "name": "I'm Gonna Defeat You!!!",
+                "cost": "6",
+                "attribute": [],
+                "trigger": "[Trigger] Give up to 1 of your opponent's Leader or Character cards −3000 power during this turn.",
+                "power": "-",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Main] If you only have {Alabasta} type Characters, trash up to 1 of your opponent's Characters with 10000 base power or less.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-017.png"
+            },
+            {
+                "id": "ST37-017_p1",
+                "number": "ST37-017",
+                "type": "C",
+                "class": "EVENT",
+                "name": "I'm Gonna Defeat You!!!",
+                "cost": "6",
+                "attribute": [],
+                "trigger": "[Trigger] Give up to 1 of your opponent's Leader or Character cards −3000 power during this turn.",
+                "power": "-",
+                "counter": "-",
+                "color": [
+                    "Red"
+                ],
+                "feature": [
+                    "Alabasta",
+                    "Straw Hat Crew"
+                ],
+                "block_icon": "5",
+                "effect": "[Main] If you only have {Alabasta} type Characters, trash up to 1 of your opponent's Characters with 10000 base power or less.",
+                "card_set": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+                "image_url": "https://asia-en.onepiece-cardgame.com/images/cardlist/card/ST37-017_p1.png"
+            }
+        ]
+    }
+}
